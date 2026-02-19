@@ -1,0 +1,107 @@
+<project xmlns="https://maven.apache.org/POM/4.0.0" xmlns:xsi="https://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.mphasisselenium.com</groupId>
+  <artifactId>Selenium-Cookies</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+  <properties> 
+
+    <maven.compiler.source>11</maven.compiler.source> 
+
+    <maven.compiler.target>11</maven.compiler.target> 
+
+ 
+
+    <selenium.version>4.40.0</selenium.version> 
+
+    <testng.version>7.11.0</testng.version> 
+
+ 
+
+    <!-- WireMock (mock server) - stable & easy --> 
+
+    <wiremock.version>2.35.0</wiremock.version> 
+
+  </properties> 
+
+ 
+
+  <dependencies> 
+
+    <!-- Selenium --> 
+
+    <dependency> 
+
+      <groupId>org.seleniumhq.selenium</groupId> 
+
+      <artifactId>selenium-java</artifactId> 
+
+      <version>${selenium.version}</version> 
+
+    </dependency> 
+
+ 
+
+    <!-- TestNG --> 
+
+    <dependency> 
+
+      <groupId>org.testng</groupId> 
+
+      <artifactId>testng</artifactId> 
+
+      <version>${testng.version}</version> 
+
+      <scope>test</scope> 
+
+    </dependency> 
+
+ 
+
+    <!-- WireMock = Mock Server --> 
+
+    <dependency> 
+
+      <groupId>com.github.tomakehurst</groupId> 
+
+      <artifactId>wiremock-jre8</artifactId> 
+
+      <version>${wiremock.version}</version> 
+
+      <scope>test</scope> 
+
+    </dependency> 
+
+  </dependencies> 
+
+ 
+
+  <build> 
+
+    <plugins> 
+
+      <!-- Runs TestNG suite --> 
+
+      <plugin> 
+
+        <groupId>org.apache.maven.plugins</groupId> 
+
+        <artifactId>maven-surefire-plugin</artifactId> 
+
+        <version>3.2.5</version> 
+
+        <configuration> 
+
+          <suiteXmlFiles> 
+
+            <suiteXmlFile>testng.xml</suiteXmlFile> 
+
+          </suiteXmlFiles> 
+
+        </configuration> 
+
+      </plugin> 
+
+    </plugins> 
+
+  </build> 
+</project>
